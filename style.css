@@ -1,0 +1,11 @@
+#todoInput{
+    width: 300px;
+    height: 40px;
+}
+li{
+    text-align: left;
+    list-style: none;
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-bottom: 10px;
+}
